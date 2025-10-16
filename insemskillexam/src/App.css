@@ -1,0 +1,31 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 2rem;
+  background-color: #f0f8ff;
+}
+
+input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.weather-info {
+  margin-top: 1.5rem;
+  background-color: #e0f7fa;
+  padding: 1rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.error {
+  color: red;
+  margin-top: 1rem;
+}
